@@ -1,0 +1,14 @@
+{
+  "policy_type": "compiled procedural instructions, not a trained distilled neural model",
+  "instruction_disclaimer": "Experimental suggestions for recorded-video research only. Rules are not trained or distilled neural weights and do not establish guard identity, enemy aim, walkability, usable cover, or game-playing competence. Generic detections and tracking can be wrong. This release does not capture a live game or execute controls. Use only with video and applications you are authorized to use; respect applicable platform rules. No performance or accuracy guarantee is provided.",
+  "rules": [
+    {"when": ["combat_confirmed", "cover_confirmed"], "instruction": "seek_verified_cover", "description": "A calibrated combat alert and usable cover are confirmed; suggest moving to that cover.", "urgent": true},
+    {"when": ["combat_confirmed"], "instruction": "reduce_exposure", "description": "A calibrated combat alert is visible; reduce exposure and check a reachable cover option.", "urgent": true},
+    {"when": ["reset"], "instruction": "reacquire_scene", "description": "The image sequence changed; discard old positions and reacquire objects.", "urgent": true},
+    {"when": ["blocked_confirmed"], "instruction": "replan_path", "description": "An obstacle was independently confirmed; check an alternative route."},
+    {"when": ["center_closing"], "instruction": "check_relative_trajectory", "description": "A tracked screen trajectory is closing on the image center; check its identity and direction before interpreting danger."},
+    {"when": ["person_visible"], "instruction": "maintain_person_tracks", "description": "Track visible person candidates and check their role; do not infer guard identity from motion."},
+    {"when": ["goal_known"], "instruction": "advance_verified_objective", "description": "Continue toward the supplied objective only along a separately verified traversable route."},
+    {"when": [], "instruction": "observe_and_build_sequence", "description": "Track scene motion and acquire object evidence; objective, detection status, and traversability are unknown."}
+  ]
+}

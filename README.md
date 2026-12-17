@@ -61,7 +61,7 @@ The CLI requires your video path; no recordings are included. By default it proc
 
 ## Processing and outputs
 
-Sparse Lucasâ€“Kanade flow uses forward/backward validation. RANSAC estimates background image translation, rotation and apparent scale. Entity flow is compared against that transform. The optional COCO detector runs through OpenCV DNN on CPU. The wrapper normalizes NanoDet output-head ordering for OpenCV 5.
+Sparse Lucas–Kanade flow uses forward/backward validation. RANSAC estimates background image translation, rotation and apparent scale. Entity flow is compared against that transform. The optional COCO detector runs through OpenCV DNN on CPU. The wrapper normalizes NanoDet output-head ordering for OpenCV 5.
 
 The asynchronous detector has one pending frame and one output slot, preventing an unbounded backlog. Stale or wrong-sequence results are rejected. Tracks expire after one second without a fresh detection. Sequence identities reset on long frame gaps, resolution changes or large image transitions.
 
@@ -73,7 +73,7 @@ OpenCV is configured for one native processing thread and FFmpeg for one decoder
 
 ## Initial measured results
 
-A 15-second Hitman 3 recording supplied 900 frames at 59.94 FPS. Tracking used 320Ã—180 images and NanoDet used 416-pixel letterboxed input. The original local replay completed on 17 December 2026.
+A 15-second Hitman 3 recording supplied 900 frames at 59.94 FPS. Tracking used 320×180 images and NanoDet used 416-pixel letterboxed input. The original local replay completed on 17 December 2026.
 
 | Measurement | Measured result |
 |---|---:|
@@ -107,6 +107,6 @@ Game-specific HUD calibration and role examples come next. Guard/civilian/player
 
 - [OpenCV](https://github.com/opencv/opencv) and its [optical-flow documentation](https://docs.opencv.org/4.x/dc/d6b/group__video__track.html), Apache-2.0.
 - [OpenCV Zoo NanoDet](https://github.com/opencv/opencv_zoo/tree/main/models/object_detection_nanodet), Apache-2.0; model and helper obtained separately.
-- The private benchmark used [MKIceAndFire's Hitman 3 recording](https://www.youtube.com/watch?v=GOfz8Ri3o5Y), section 600â€“615 seconds. The recording and screenshots are not distributed here. HITMAN and its associated marks belong to their respective owners; this project is not affiliated with or endorsed by the game publisher.
+- The private benchmark used [MKIceAndFire's Hitman 3 recording](https://www.youtube.com/watch?v=GOfz8Ri3o5Y), section 600–615 seconds. The recording and screenshots are not distributed here. HITMAN and its associated marks belong to their respective owners; this project is not affiliated with or endorsed by the game publisher.
 
 No license for the original project code has been selected for this initial public release. Public visibility alone does not grant a reuse license. Upstream dependencies retain their own licenses.

@@ -1,0 +1,465 @@
+{
+  "source": "user-supplied-hitman3-15s-recording.mp4",
+  "source_fps": 59.94005994005994,
+  "source_frames_processed": 900,
+  "source_seconds": 15.015,
+  "tracking_width": 320,
+  "wall_seconds": 15.083751900005154,
+  "cpu_seconds_all_threads": 9.71875,
+  "paced": true,
+  "measured_wall_fps": 59.66685251563256,
+  "opencv_threads": 1,
+  "opencv_version": "5.1.0",
+  "numpy_version": "2.2.6",
+  "decoder_threads_reported": 1.0,
+  "python_processing_threads": 2,
+  "gpu_used": false,
+  "motion_and_state": {
+    "count": 900,
+    "mean_ms": 2.7410717794878616,
+    "median_ms": 2.293249999638647,
+    "p95_ms": 5.6791150302160505,
+    "max_ms": 15.217999985907227
+  },
+  "decode": {
+    "count": 900,
+    "mean_ms": 3.8688682220203594,
+    "median_ms": 3.767350019188598,
+    "p95_ms": 5.365384987089782,
+    "max_ms": 13.056099996902049
+  },
+  "strategy": {
+    "count": 75,
+    "mean_ms": 0.45650667045265436,
+    "median_ms": 0.40090002585202456,
+    "p95_ms": 0.5482500069774687,
+    "max_ms": 3.258700016885996
+  },
+  "strategy_updates": 75,
+  "strategy_target_hz": 5,
+  "detector_target_hz": 5,
+  "detector_requests": 75,
+  "detector_completed": 75,
+  "detector_queue_replaced": 0,
+  "detector_latency": {
+    "count": 75,
+    "mean_ms": 40.59422400391971,
+    "median_ms": 38.70440000900999,
+    "p95_ms": 49.446630012243986,
+    "max_ms": 51.002100051846355
+  },
+  "detector_model_load_ms": 27.52830000827089,
+  "accepted_detection_age": {
+    "count": 75,
+    "mean_ms": 52.05199999999995,
+    "median_ms": 50.05000000000015,
+    "p95_ms": 66.73333333333353,
+    "max_ms": 66.73333333333353
+  },
+  "detector_result_accepts": 75,
+  "detector_result_rejects": 0,
+  "detector_errors": [],
+  "detector_stopped": true,
+  "frames_late_for_source_deadline": 2,
+  "sequence_resets": 0,
+  "event_observation_counts": {
+    "object_acquired": 42,
+    "feature_extent_changed": 214,
+    "screen_direction_changed": 97,
+    "object_expired": 32
+  },
+  "last_state": {
+    "schema_version": 1,
+    "timestamp": 14.998316666666668,
+    "sequence_id": 0,
+    "camera": {
+      "status": "estimated_screen_transform",
+      "dx": -0.607418261326765,
+      "dy": -0.12678132063275868,
+      "rotation_degrees": 0.01028251746440662,
+      "scale": 1.0018529423558007,
+      "fit_fraction": 1.0
+    },
+    "entities": [
+      {
+        "track_id": 9,
+        "label": "person",
+        "role": "unknown",
+        "box": [
+          1.5969347953796387,
+          82.83475917198464,
+          52.073570440312,
+          175.63246098707532
+        ],
+        "detection_age_seconds": 0.7841,
+        "flow_confidence": 1.0,
+        "motion_px_per_second": [
+          35.74086815046089,
+          -11.384914061953896
+        ],
+        "feature_extent_log_rate": -0.02260877410136929,
+        "curve_turn_degrees": 0.06615791030498702,
+        "center_closing": false,
+        "closest_approach_seconds": 3.7000703878202517,
+        "predicted_screen_miss_px": 3.0345208086288213,
+        "aim_at_player": "unknown",
+        "world_distance": "unknown",
+        "trajectory_screen_pixels": [
+          [
+            8.6753,
+            47.11,
+            91.552
+          ],
+          [
+            8.8755,
+            46.689,
+            91.55
+          ],
+          [
+            9.0757,
+            46.727,
+            91.551
+          ],
+          [
+            9.2759,
+            46.73,
+            91.542
+          ],
+          [
+            9.4761,
+            52.529,
+            112.21
+          ],
+          [
+            9.6763,
+            54.501,
+            112.612
+          ],
+          [
+            9.8765,
+            57.083,
+            117.803
+          ],
+          [
+            10.0767,
+            59.319,
+            122.417
+          ],
+          [
+            10.2769,
+            63.9,
+            131.189
+          ],
+          [
+            10.4771,
+            60.337,
+            131.438
+          ],
+          [
+            10.6773,
+            51.896,
+            132.0
+          ],
+          [
+            10.8775,
+            49.609,
+            132.809
+          ],
+          [
+            11.0777,
+            40.964,
+            131.789
+          ],
+          [
+            11.2779,
+            46.046,
+            131.826
+          ],
+          [
+            11.4781,
+            64.059,
+            128.01
+          ],
+          [
+            11.6783,
+            68.19,
+            128.242
+          ],
+          [
+            11.8785,
+            81.722,
+            126.337
+          ],
+          [
+            12.0787,
+            90.017,
+            127.789
+          ],
+          [
+            12.2789,
+            94.099,
+            127.633
+          ],
+          [
+            12.4791,
+            93.192,
+            126.929
+          ],
+          [
+            12.6793,
+            84.146,
+            129.216
+          ],
+          [
+            12.8795,
+            83.807,
+            129.32
+          ],
+          [
+            13.0797,
+            84.811,
+            127.992
+          ],
+          [
+            13.2799,
+            86.285,
+            128.154
+          ],
+          [
+            13.4801,
+            87.677,
+            128.213
+          ],
+          [
+            13.697,
+            59.657,
+            126.805
+          ],
+          [
+            13.8972,
+            27.985,
+            126.675
+          ],
+          [
+            14.0974,
+            25.917,
+            126.677
+          ],
+          [
+            14.2976,
+            25.185,
+            129.234
+          ],
+          [
+            14.4978,
+            24.75,
+            129.244
+          ],
+          [
+            14.698,
+            26.847,
+            129.228
+          ],
+          [
+            14.8982,
+            26.847,
+            129.233
+          ]
+        ]
+      },
+      {
+        "track_id": 13,
+        "label": "person",
+        "role": "unknown",
+        "box": [
+          20.366134758555795,
+          86.0394807588985,
+          72.01556525376144,
+          182.77757627473693
+        ],
+        "detection_age_seconds": 0.9843,
+        "flow_confidence": 1.0,
+        "motion_px_per_second": [
+          6.095233526405781,
+          -2.2455370294602424
+        ],
+        "feature_extent_log_rate": -0.3733757232865468,
+        "curve_turn_degrees": 15.929919970592735,
+        "center_closing": false,
+        "closest_approach_seconds": 18.803823879988713,
+        "predicted_screen_miss_px": 2.327333046414599,
+        "aim_at_player": "unknown",
+        "world_distance": "unknown",
+        "trajectory_screen_pixels": [
+          [
+            13.8805,
+            79.526,
+            130.261
+          ],
+          [
+            14.0807,
+            59.034,
+            131.32
+          ],
+          [
+            14.2809,
+            38.168,
+            133.853
+          ],
+          [
+            14.4811,
+            36.913,
+            134.193
+          ],
+          [
+            14.6813,
+            49.181,
+            133.954
+          ],
+          [
+            14.8815,
+            49.465,
+            134.089
+          ]
+        ]
+      },
+      {
+        "track_id": 14,
+        "label": "person",
+        "role": "unknown",
+        "box": [
+          147.8501176435779,
+          84.34715275940519,
+          174.6154604268833,
+          136.9439972835809
+        ],
+        "detection_age_seconds": 0.5839,
+        "flow_confidence": 1.0,
+        "motion_px_per_second": [
+          -8.036511940107955,
+          -8.475739239286987
+        ],
+        "feature_extent_log_rate": -2.773092338543022,
+        "curve_turn_degrees": 4.88575898698366,
+        "center_closing": true,
+        "closest_approach_seconds": 1.3552913568824985,
+        "predicted_screen_miss_px": 13.310691996968297,
+        "aim_at_player": "unknown",
+        "world_distance": "unknown",
+        "trajectory_screen_pixels": [
+          [
+            14.2809,
+            136.958,
+            109.803
+          ],
+          [
+            14.4811,
+            136.413,
+            109.222
+          ],
+          [
+            14.6813,
+            159.622,
+            110.625
+          ],
+          [
+            14.8815,
+            163.587,
+            110.619
+          ]
+        ]
+      }
+    ],
+    "strategy": null,
+    "events": [
+      {
+        "event": "screen_direction_changed",
+        "timestamp": 14.464450000000001,
+        "track_id": 9,
+        "degrees": -44.567966968461924
+      },
+      {
+        "event": "feature_extent_changed",
+        "timestamp": 14.5145,
+        "track_id": 13,
+        "log_rate": 0.39241769879405863
+      },
+      {
+        "event": "screen_direction_changed",
+        "timestamp": 14.597916666666666,
+        "track_id": 12,
+        "degrees": 36.425804797764954
+      },
+      {
+        "event": "feature_extent_changed",
+        "timestamp": 14.597916666666666,
+        "track_id": 12,
+        "log_rate": -6.702816287800109
+      },
+      {
+        "event": "feature_extent_changed",
+        "timestamp": 14.614600000000001,
+        "track_id": 9,
+        "log_rate": 2.57146210371127
+      },
+      {
+        "event": "screen_direction_changed",
+        "timestamp": 14.614600000000001,
+        "track_id": 14,
+        "degrees": 153.0151032626438
+      },
+      {
+        "event": "object_expired",
+        "timestamp": 14.614600000000001,
+        "track_id": 12
+      },
+      {
+        "event": "feature_extent_changed",
+        "timestamp": 14.698016666666668,
+        "track_id": 14,
+        "log_rate": 5.124407748317108
+      },
+      {
+        "event": "screen_direction_changed",
+        "timestamp": 14.781433333333334,
+        "track_id": 9,
+        "degrees": 81.44767962333484
+      },
+      {
+        "event": "feature_extent_changed",
+        "timestamp": 14.948266666666667,
+        "track_id": 13,
+        "log_rate": 0.33521680025357253
+      },
+      {
+        "event": "feature_extent_changed",
+        "timestamp": 14.998316666666668,
+        "track_id": 14,
+        "log_rate": -2.773092338543022
+      }
+    ],
+    "scene_description": "3 person candidates. Image transform dx=-0.2px, dy=-0.1px, scale=1.002. Roles, enemy aim, walkability and usable cover are unverified.",
+    "strategy_updated": false,
+    "coordinate_space": "screen_pixels_320x180",
+    "map_type": "screen_sequence_memory_not_3D_map",
+    "detector_enabled": true,
+    "trained_distilled_model": false,
+    "game_inputs_executed": false,
+    "motion_and_state_ms": 3.520399972330779,
+    "strategy_ms": 0.0
+  },
+  "trained_distilled_model": false,
+  "controls_executed": false,
+  "semantic_accuracy_validated": false,
+  "error": null,
+  "measurement_scope": "Recorded replay. Model load excluded, shutdown included. No active-game contention, display, screen capture, or LLM. 100-FPS input not tested; clip is ~60FPS.",
+  "model_provenance": {
+    "source": "https://github.com/opencv/opencv_zoo/tree/main/models/object_detection_nanodet",
+    "license": "Apache-2.0",
+    "model_sha256": "4b82da9944b88577175ee23a459dce2e26e6e4be573def65b1055dc2d9720186",
+    "helper_sha256": "5ba84922eaefdc48d0066cffdfb721d0d434c5f3b92213563161e00da26cea1b"
+  },
+  "benchmark_origin": "Historical local prototype; not a rerun of the portable public copy",
+  "sanitization": "Private absolute source path replaced; numerical measurements unchanged",
+  "original_source_sha256": "3067e7741bf81e7250cc955c12bad45a59aafc8857aaaf81b78317c60257316c"
+}
